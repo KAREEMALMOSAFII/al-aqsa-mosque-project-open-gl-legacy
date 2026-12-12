@@ -1,0 +1,24 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.sdf
+*.opensdf
+*.ipch
+ipch/
+
+# Build output
+Debug/
+Release/
+x64/
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.exe
+*.tlog
+*.log
+*.lastbuildstate
+*.res
+*.pch
+*.manifest
