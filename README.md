@@ -1,5 +1,7 @@
 # Al-Aqsa Mosque: OpenGL walkthrough (legacy)
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A 3D walkthrough of the Al-Aqsa Mosque compound, written in C++ with legacy (fixed-function) OpenGL. This was a university graphics project. You walk around the site in first or third person, with day, midday, sunset and night skies, collision against the buildings, and sound effects.
 
 > Legacy code: it targets Windows and Visual Studio 2012, and uses GLAUX, GLUT and DirectSound, all of which are old. It is kept here as a record of the project.
